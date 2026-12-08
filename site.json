@@ -1,13 +1,13 @@
 {
   "siteUrl": "https://infiniteaibyvoidscripts.github.io",
-  "version": "0.3.24",
-  "sizeBytes": 8509642,
+  "version": "0.3.25",
+  "sizeBytes": 8529092,
   "sizeLabel": "8.1 MB",
-  "sha256": "284c21e55b0b7893f01203825bbb0f4feda7f2612caa6e108fe35c6f9ed38d68",
+  "sha256": "cf51162e301ff0108e0c008c6ab09dbd52379fad90787a7d94f91943f7036602",
   "releaseDate": "8 December 2026",
   "downloadUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe",
   "releasesUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases",
-  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.3.24",
+  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.3.25",
   "setupRepoUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup",
   "discordUrl": "https://discord.gg/TV4QpdKA4q",
   "store": {
@@ -17,12 +17,16 @@
   "updated": "2026-12-08",
   "modelModes": [
     {
-      "name": "Auto Pick",
+      "name": "Infinite Max",
+      "text": "Always uses the strongest ready model. It is slower, so keep it for harder work."
+    },
+    {
+      "name": "Infinite Pro",
       "text": "Picks the right model for each task: text, code, images or video."
     },
     {
-      "name": "Max Quality",
-      "text": "Always uses the strongest ready text model. It is slower, so keep it for harder work."
+      "name": "Infinite Fast",
+      "text": "Uses the quickest ready model, for short answers and quick edits."
     }
   ],
   "models": [

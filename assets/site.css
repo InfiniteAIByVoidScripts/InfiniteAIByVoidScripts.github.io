@@ -240,7 +240,7 @@ pre { max-width: 100%; overflow-x: auto; }
 
 /* ---------- Hero kicker, model showcase and tools grid ---------- */
 .hero h1 .kicker { display: block; font-size: .8rem; font-stretch: 100%; font-weight: 700; letter-spacing: .14em; color: var(--blue); margin-bottom: 18px; }
-.modes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: clamp(36px, 5vw, 56px); }
+.modes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: clamp(36px, 5vw, 56px); }
 .mode { border: 1px solid var(--line); border-left: 3px solid var(--blue); border-radius: var(--radius-m); background: var(--panel); padding: 24px 26px; }
 .mode h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); font-stretch: 125%; font-weight: 800; margin-bottom: 8px; }
 .mode p { margin: 0; color: #c9d0dd; }
