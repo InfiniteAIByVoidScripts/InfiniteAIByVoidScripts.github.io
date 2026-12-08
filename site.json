@@ -1,14 +1,17 @@
 {
   "siteUrl": "https://infiniteaibyvoidscripts.github.io",
   "version": "0.3.24",
-  "sizeBytes": 8505522,
+  "sizeBytes": 8511806,
   "sizeLabel": "8.1 MB",
-  "sha256": "aeeea3d1cc1152a09cd5ae520d2d7fa593b579936cdb1e5522193b599b4ae544",
+  "sha256": "354585d7f5171be6fa34c6296a152f379d779c473904c9bbae461be776f4693e",
   "releaseDate": "8 December 2026",
   "downloadUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe",
   "releasesUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases",
   "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.3.24",
   "setupRepoUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup",
   "discordUrl": "https://discord.gg/TV4QpdKA4q",
-  "store": { "version": "1.0.0.0", "status": "prepared, not yet submitted" }
+  "store": {
+    "version": "1.0.0.0",
+    "status": "prepared, not yet submitted"
+  }
 }
