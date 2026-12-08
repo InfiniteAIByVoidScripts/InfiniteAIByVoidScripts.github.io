@@ -1,0 +1,56 @@
+<!--{"title":"Computer Control","description":"How Computer Control in INFINITE AI works: a permission you switch on, sessions that open only for a real desktop task, and a clear panel, outline and pointer ring while it runs.","nav":"computer-control"}-->
+<header class="page-head">
+  <div class="wrap">
+    <h1>Computer Control</h1>
+    <p class="lede">Computer Control lets INFINITE AI use your mouse and keyboard for a task that needs your desktop. It is off until you switch it on, and it only ever acts inside a session you can see and stop.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="switch" style="margin-top:0">The switch is a permission</h2>
+    <p>There is one switch, on the <b>Computer Control</b> page in the Workspace section of the sidebar. It decides whether INFINITE AI may use the computer at all.</p>
+    <ul>
+      <li><b>Off</b> (the default): INFINITE AI cannot take screenshots, move the pointer, click or type. If you ask for something that needs the desktop, it tells you to switch Computer Control on first and keeps the task in the chat.</li>
+      <li><b>On</b>: INFINITE AI may start a session when a task really needs the desktop. Switching it on does not open a session, a window or anything else by itself.</li>
+    </ul>
+    <p>The setting is remembered when you move between pages and when you restart INFINITE AI. Setup never turns it on for you.</p>
+    <figure class="shot quiet" style="margin:0 0 1.6em"><img src="assets/shots/computer-control.webp" width="1440" height="900" alt="The Computer Control page with the switch on and the task box ready." loading="lazy"></figure>
+
+    <h2 id="session">What happens during a session</h2>
+    <p>A session opens only when a task needs your screen, for example "open Notepad and write a shopping list". Ordinary questions, such as how to write a loop, never open one.</p>
+    <ol class="steps">
+      <li><b>INFINITE AI becomes a small panel</b>It moves to the top right corner of your screen, with a blue outline, and stays on top so you can always see what it is doing.</li>
+      <li><b>A bar shows the session</b>The top of the panel says INFINITE AI is using your computer, with what it is doing now, a Pause button and a Stop button.</li>
+      <li><b>A blue ring follows the pointer</b>While INFINITE AI moves the pointer, a blue ring sits around it, so you always know who is in control.</li>
+      <li><b>The task is checked and the session ends</b>Agents look at the screen, plan, do the work and check the result. Then the window goes back to how it was and the result is posted in the chat.</li>
+    </ol>
+    <p>Only one task can use the computer at a time. If a second desktop task arrives while one is running, it does not start. INFINITE AI says the computer is busy, and you can ask again once the first task ends.</p>
+
+    <h2 id="stop">Stopping</h2>
+    <ul>
+      <li><b>Stop</b> in the session bar, or in the task card in the chat, ends the session at once. INFINITE AI does not reopen it on its own.</li>
+      <li><b>Switching Computer Control off</b> during a session ends the session immediately and blocks any further input.</li>
+      <li><b>Closing INFINITE AI</b> ends the session first, so nothing keeps running after the app is gone.</li>
+      <li><b>Pause</b> hands the mouse and keyboard back to you until you resume.</li>
+    </ul>
+
+    <h2 id="states">What the status means</h2>
+    <ul class="state-list">
+      <li><b><span class="dot" style="background:var(--muted)"></span>Off</b><span>INFINITE AI cannot use the computer.</span></li>
+      <li><b><span class="dot" style="background:var(--ok)"></span>On</b><span>Waiting for a task. Nothing is running.</span></li>
+      <li><b><span class="dot" style="background:var(--blue)"></span>Starting</b><span>A task asked for the desktop and the session is opening.</span></li>
+      <li><b><span class="dot" style="background:var(--blue)"></span>Active</b><span>INFINITE AI is using the computer now.</span></li>
+      <li><b><span class="dot" style="background:var(--ok)"></span>Completed</b><span>The task finished and the session ended.</span></li>
+      <li><b><span class="dot" style="background:var(--warn)"></span>Stopped</b><span>You stopped it, or it was interrupted. The session ended.</span></li>
+    </ul>
+
+    <h2 id="safety">What always asks first</h2>
+    <p>Even with Computer Control on, INFINITE AI asks before payments, passwords, account changes, deleting and publishing. In Plan mode it only looks and never clicks or types.</p>
+    <div class="note"><p>The panel and the blue outline are left out of INFINITE AI's own screenshots, so they never get in the way of what it is looking at.</p></div>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#switch">The switch</a></li><li><a href="#session">During a session</a></li><li><a href="#stop">Stopping</a></li><li><a href="#states">Status</a></li><li><a href="#safety">What always asks</a></li></ul>
+    {{DOWNLOAD_BUTTON}}
+  </aside>
+</div>

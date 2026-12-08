@@ -1,0 +1,43 @@
+<!--{"title":"Installation","description":"Install, update and uninstall INFINITE AI on Windows 10 and 11, and check your download with its SHA-256 hash.","nav":"start"}-->
+<header class="page-head">
+  <div class="wrap">
+    <h1>Installation</h1>
+    <p class="lede">INFINITE AI installs for your Windows user only and does not need administrator rights for the app itself.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="needs" style="margin-top:0">What you need</h2>
+    <ul>
+      <li>Windows 10 or 11, 64 bit.</li>
+      <li>An internet connection for the first setup.</li>
+      <li>Free disk space for the app, and for Docker Desktop if you do not have it yet.</li>
+    </ul>
+
+    <h2 id="install">Install</h2>
+    <ol class="steps">
+      <li><b>Download the installer</b><a href="{{DOWNLOAD}}">Infinite-AI-Setup.exe</a>, version {{VERSION}}, {{SIZE}}.</li>
+      <li><b>Run it</b>If Windows SmartScreen says it protected your PC, choose <b>More info</b> and then <b>Run anyway</b>. The installer has no paid code signing certificate yet, so SmartScreen does not recognise it. You can check the file first with its hash, below.</li>
+      <li><b>Finish</b>INFINITE AI goes into <code>%LOCALAPPDATA%\INFINITE AI</code> with a Start menu shortcut in the VOID SCRIPTS folder. A desktop shortcut and starting the app at the end are both ticked by default.</li>
+      <li><b>Let it set up what it needs</b>On first start, a setup window installs anything missing (Docker Desktop, Git, Node.js) and downloads FreeLLMAPI. Windows asks you to approve each of those installers.</li>
+    </ol>
+    <p>WebView2, which INFINITE AI uses to draw its window, is installed automatically if your PC does not have it.</p>
+
+    <h2 id="verify">Check your download</h2>
+    <p>Every release includes a <code>SHA256SUMS.txt</code> file. In PowerShell, in the folder you downloaded to:</p>
+    <pre><code>Get-FileHash .\Infinite-AI-Setup.exe -Algorithm SHA256</code></pre>
+    <p>The result must match the hash for version {{VERSION}}:</p>
+    <pre class="hash"><code>{{SHA}}</code></pre>
+
+    <h2 id="update">Update</h2>
+    <p>INFINITE AI checks for a new version when it starts and asks before installing it. You can also run a newer installer over your current copy at any time. Your settings, conversations, projects and saved key are kept.</p>
+
+    <h2 id="uninstall">Uninstall</h2>
+    <p>Open Windows <b>Settings</b>, then <b>Apps</b>, find INFINITE AI and choose <b>Uninstall</b>. Your settings and conversations are kept unless you tick the option to delete the app data. Docker Desktop, Git and Node.js are not removed.</p>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#needs">What you need</a></li><li><a href="#install">Install</a></li><li><a href="#verify">Check your download</a></li><li><a href="#update">Update</a></li><li><a href="#uninstall">Uninstall</a></li></ul>
+    {{DOWNLOAD_BUTTON}}
+  </aside>
+</div>

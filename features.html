@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Features | INFINITE AI</title>
+<meta name="description" content="What INFINITE AI does today: chat with many AI models, projects with clear folder access, Roblox Studio and Blender, agents, Computer Control and the Skills Marketplace.">
+<meta name="theme-color" content="#0a0f1c">
+<meta property="og:title" content="Features | INFINITE AI">
+<meta property="og:description" content="What INFINITE AI does today: chat with many AI models, projects with clear folder access, Roblox Studio and Blender, agents, Computer Control and the Skills Marketplace.">
+<meta property="og:image" content="https://infiniteaibyvoidscripts.github.io/assets/img/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="INFINITE AI home">
+      <img src="assets/img/icon-180.png" alt="" width="36" height="36">
+      <span><b>INFINITE AI</b><small>by Void Scripts</small></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="features.html" aria-current="page">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html">Get started</a><a href="download.html">Download</a><a href="faq.html">FAQ</a></nav>
+    <a class="btn btn-primary btn-small btn-download" href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOWNLOAD INFINITE AI</a>
+    <details class="menu">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav class="menu-panel" aria-label="Main (small screens)"><a href="features.html" aria-current="page">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html">Get started</a><a href="download.html">Download</a><a href="faq.html">FAQ</a><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe">Download INFINITE AI</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <h1>Features</h1>
+    <p class="lede">This page lists what is in INFINITE AI 0.3.24. If something is not here, it is not in the app yet.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="models" style="margin-top:0">AI models, your choice</h2>
+    <p>INFINITE AI talks to models through FreeLLMAPI, a gateway that runs on your own PC. You add the providers you want to use, free or paid, and INFINITE AI shows which models are ready.</p>
+    <ul>
+      <li><b>Auto</b> picks a model that is ready for the task. You can also pick one yourself in the message box.</li>
+      <li>Local models from Ollama and LM Studio work as well, if you have them installed.</li>
+      <li>Your provider keys stay on your PC. The key INFINITE AI uses is kept in Windows Credential Manager.</li>
+    </ul>
+
+    <h2 id="chat">Chat that shows its work</h2>
+    <p>Conversations are saved on your PC. You can rename, organise and delete them. When a reply uses tools, the message lists each tool that ran and what it changed.</p>
+    <ul>
+      <li>Work done in Roblox Studio, Blender and your project files is read back after it runs, so INFINITE AI reports a change only when it can see it.</li>
+      <li>Failed steps are reported as failed, with the reason.</li>
+      <li>Right-click a word with a red underline in the message box to choose a spelling fix.</li>
+    </ul>
+
+    <h2 id="projects">Projects and file access</h2>
+    <p>Projects live in a workspace folder, <code>Documents\Infinite AI</code> by default. A new project starts with no access. You choose <b>Read only</b> or <b>Trusted</b> for each one, and you can change it at any time.</p>
+
+    <h2 id="agents">Agents</h2>
+    <p>Bigger tasks can be split between specialist agents that inspect, plan, build and check. Their progress shows as a task list in the chat, and a task is only marked complete when its output backs it up.</p>
+
+    <h2 id="roblox">Roblox Studio</h2>
+    <p>Connect Roblox Studio and INFINITE AI can read, write and edit your place through Studio's MCP integration. Normal development runs without interruptions. Bulk deletion, publishing, saving over the place, uploads and Open Cloud actions always ask you first. A separate switch for Studio input control is off by default.</p>
+
+    <h2 id="blender">Blender</h2>
+    <p>With the Blender integration connected, INFINITE AI can create and change models, scenes and materials, and check the result in the scene.</p>
+
+    <h2 id="computer">Computer Control</h2>
+    <p>INFINITE AI can use your mouse and keyboard for tasks that need your desktop, only after you switch Computer Control on. <a href="computer-control.html">Read how it works</a>.</p>
+
+    <h2 id="skills">Skills and the Skills Marketplace</h2>
+    <p>Skills teach INFINITE AI how to do specific jobs well. Installed skills are picked automatically when they fit a request, and INFINITE AI can suggest one you do not have yet. The marketplace has 250 skills: 150 Official and 100 Community. <a href="marketplace.html">More about the marketplace</a>.</p>
+
+    <h2 id="check">Setup and System Check</h2>
+    <p>The first launch walks you through six short steps and tests each one for real. System Check runs every test again whenever you want and tells you exactly what to fix.</p>
+
+    <h2 id="updates">Updates</h2>
+    <p>INFINITE AI checks for a new version when it starts and asks before installing it. Updates are signed, and the app refuses one whose signature does not match.</p>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul>
+      <li><a href="#models">AI models</a></li><li><a href="#chat">Chat</a></li><li><a href="#projects">Projects</a></li><li><a href="#agents">Agents</a></li><li><a href="#roblox">Roblox Studio</a></li><li><a href="#blender">Blender</a></li><li><a href="#computer">Computer Control</a></li><li><a href="#skills">Skills</a></li><li><a href="#check">System Check</a></li><li><a href="#updates">Updates</a></li>
+    </ul>
+    <a class="btn btn-primary" href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOWNLOAD INFINITE AI</a>
+  </aside>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/icon-180.png" alt="" width="36" height="36"><span><b>INFINITE AI</b><small>by Void Scripts</small></span></a>
+        <p class="muted" style="margin-top:16px;max-width:36ch">This is the official website of INFINITE AI. INFINITE AI is made by Void Scripts.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul><li><a href="features.html">Features</a></li><li><a href="computer-control.html">Computer Control</a></li><li><a href="marketplace.html">Skills Marketplace</a></li><li><a href="download.html">Download</a></li></ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul><li><a href="getting-started.html">Get started</a></li><li><a href="installation.html">Installation</a></li><li><a href="account.html">Account setup</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="faq.html">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h2>Community</h2>
+        <ul><li><a href="https://discord.gg/TV4QpdKA4q" rel="noopener">Discord</a></li><li><a href="community.html">Community guidelines</a></li><li><a href="support.html">Contact and support</a></li><li><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup" rel="noopener">GitHub</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-base"><span>INFINITE AI 0.3.24 for Windows. Made by Void Scripts.</span><span>Official website of INFINITE AI</span></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation | INFINITE AI</title>
+<meta name="description" content="Install, update and uninstall INFINITE AI on Windows 10 and 11, and check your download with its SHA-256 hash.">
+<meta name="theme-color" content="#0a0f1c">
+<meta property="og:title" content="Installation | INFINITE AI">
+<meta property="og:description" content="Install, update and uninstall INFINITE AI on Windows 10 and 11, and check your download with its SHA-256 hash.">
+<meta property="og:image" content="https://infiniteaibyvoidscripts.github.io/assets/img/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="INFINITE AI home">
+      <img src="assets/img/icon-180.png" alt="" width="36" height="36">
+      <span><b>INFINITE AI</b><small>by Void Scripts</small></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="features.html">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html" aria-current="page">Get started</a><a href="download.html">Download</a><a href="faq.html">FAQ</a></nav>
+    <a class="btn btn-primary btn-small btn-download" href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOWNLOAD INFINITE AI</a>
+    <details class="menu">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav class="menu-panel" aria-label="Main (small screens)"><a href="features.html">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html" aria-current="page">Get started</a><a href="download.html">Download</a><a href="faq.html">FAQ</a><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe">Download INFINITE AI</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <h1>Installation</h1>
+    <p class="lede">INFINITE AI installs for your Windows user only and does not need administrator rights for the app itself.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="needs" style="margin-top:0">What you need</h2>
+    <ul>
+      <li>Windows 10 or 11, 64 bit.</li>
+      <li>An internet connection for the first setup.</li>
+      <li>Free disk space for the app, and for Docker Desktop if you do not have it yet.</li>
+    </ul>
+
+    <h2 id="install">Install</h2>
+    <ol class="steps">
+      <li><b>Download the installer</b><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe">Infinite-AI-Setup.exe</a>, version 0.3.24, 8.1 MB.</li>
+      <li><b>Run it</b>If Windows SmartScreen says it protected your PC, choose <b>More info</b> and then <b>Run anyway</b>. The installer has no paid code signing certificate yet, so SmartScreen does not recognise it. You can check the file first with its hash, below.</li>
+      <li><b>Finish</b>INFINITE AI goes into <code>%LOCALAPPDATA%\INFINITE AI</code> with a Start menu shortcut in the VOID SCRIPTS folder. A desktop shortcut and starting the app at the end are both ticked by default.</li>
+      <li><b>Let it set up what it needs</b>On first start, a setup window installs anything missing (Docker Desktop, Git, Node.js) and downloads FreeLLMAPI. Windows asks you to approve each of those installers.</li>
+    </ol>
+    <p>WebView2, which INFINITE AI uses to draw its window, is installed automatically if your PC does not have it.</p>
+
+    <h2 id="verify">Check your download</h2>
+    <p>Every release includes a <code>SHA256SUMS.txt</code> file. In PowerShell, in the folder you downloaded to:</p>
+    <pre><code>Get-FileHash .\Infinite-AI-Setup.exe -Algorithm SHA256</code></pre>
+    <p>The result must match the hash for version 0.3.24:</p>
+    <pre class="hash"><code>aeeea3d1cc1152a09cd5ae520d2d7fa593b579936cdb1e5522193b599b4ae544</code></pre>
+
+    <h2 id="update">Update</h2>
+    <p>INFINITE AI checks for a new version when it starts and asks before installing it. You can also run a newer installer over your current copy at any time. Your settings, conversations, projects and saved key are kept.</p>
+
+    <h2 id="uninstall">Uninstall</h2>
+    <p>Open Windows <b>Settings</b>, then <b>Apps</b>, find INFINITE AI and choose <b>Uninstall</b>. Your settings and conversations are kept unless you tick the option to delete the app data. Docker Desktop, Git and Node.js are not removed.</p>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#needs">What you need</a></li><li><a href="#install">Install</a></li><li><a href="#verify">Check your download</a></li><li><a href="#update">Update</a></li><li><a href="#uninstall">Uninstall</a></li></ul>
+    <a class="btn btn-primary" href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOWNLOAD INFINITE AI</a>
+  </aside>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/icon-180.png" alt="" width="36" height="36"><span><b>INFINITE AI</b><small>by Void Scripts</small></span></a>
+        <p class="muted" style="margin-top:16px;max-width:36ch">This is the official website of INFINITE AI. INFINITE AI is made by Void Scripts.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul><li><a href="features.html">Features</a></li><li><a href="computer-control.html">Computer Control</a></li><li><a href="marketplace.html">Skills Marketplace</a></li><li><a href="download.html">Download</a></li></ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul><li><a href="getting-started.html">Get started</a></li><li><a href="installation.html">Installation</a></li><li><a href="account.html">Account setup</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="faq.html">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h2>Community</h2>
+        <ul><li><a href="https://discord.gg/TV4QpdKA4q" rel="noopener">Discord</a></li><li><a href="community.html">Community guidelines</a></li><li><a href="support.html">Contact and support</a></li><li><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup" rel="noopener">GitHub</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-base"><span>INFINITE AI 0.3.24 for Windows. Made by Void Scripts.</span><span>Official website of INFINITE AI</span></div>
+  </div>
+</footer>
+</body>
+</html>

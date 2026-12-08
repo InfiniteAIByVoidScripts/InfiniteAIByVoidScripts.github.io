@@ -1,0 +1,56 @@
+<!--{"title":"Troubleshooting","description":"Fix common INFINITE AI problems: the gateway is offline, a model does not answer, Docker is missing, Roblox Studio does not connect, and Computer Control will not start.","nav":"faq"}-->
+<header class="page-head">
+  <div class="wrap">
+    <h1>Troubleshooting</h1>
+    <p class="lede">Start with <b>System Check</b> in the sidebar. It tests every part of your setup and says what failed and how to fix it. The sections below cover the most common cases.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="gateway" style="margin-top:0">The gateway shows as offline</h2>
+    <p>INFINITE AI talks to models through FreeLLMAPI, which runs in Docker on your PC. On start, INFINITE AI starts Docker Desktop and the gateway for you and shows the progress in a small panel.</p>
+    <ul>
+      <li>Wait for Docker Desktop to finish starting, then check again.</li>
+      <li>If Docker Desktop is not installed, open <b>Settings</b>, then <b>System check</b>, to open the setup window that installs it.</li>
+      <li>If the gateway still does not answer, restart Docker Desktop and then INFINITE AI.</li>
+    </ul>
+
+    <h2 id="model">A model does not answer</h2>
+    <ul>
+      <li>Free providers are sometimes busy or rate limited. Try again in a minute, or keep the model on Auto so INFINITE AI can pick another ready model.</li>
+      <li>Open the FreeLLMAPI dashboard and check that your provider keys are still valid.</li>
+      <li>If you replaced your unified key, paste the new one in <b>Settings</b>, under <b>AI Provider Connection</b>.</li>
+    </ul>
+
+    <h2 id="key">Setup says Saved, not yet verified</h2>
+    <p>The key is stored but no model has answered with it yet. Choose <b>Send a test request</b>. If it fails, the message says why, for example that the gateway is offline or the key was refused.</p>
+
+    <h2 id="roblox">Roblox Studio does not connect</h2>
+    <ul>
+      <li>Open Roblox Studio and a place first. INFINITE AI connects through Studio's MCP integration while Studio is running.</li>
+      <li>Open <b>Integrations</b> and run the check for Roblox Studio. It says whether the app is not running, a dependency is missing or the connection failed.</li>
+      <li>Node.js is needed for some Studio connections. The setup window can install it.</li>
+    </ul>
+
+    <h2 id="computer">Computer Control will not start a task</h2>
+    <ul>
+      <li><b>It says Computer Control is switched off.</b> Open <b>Computer Control</b> in the sidebar and switch it on, then ask again or press <b>Start task</b> on the card in the chat.</li>
+      <li><b>It says another task is using the computer.</b> Only one desktop task runs at a time. Wait for it to finish or stop it, then try again.</li>
+      <li><b>It says it is not ready.</b> The message names the problem. Fix it, then use the check again button on the card.</li>
+    </ul>
+
+    <h2 id="smartscreen">Windows blocked the installer</h2>
+    <p>Choose <b>More info</b>, then <b>Run anyway</b>. To be sure the file is genuine, compare its SHA-256 hash with the one on the <a href="download.html">download page</a>.</p>
+
+    <h2 id="spelling">Right-click shows no spelling fixes</h2>
+    <p>The spelling menu appears only in the chat message box, on a word with a red underline. A correctly spelled word shows no menu. Everywhere else in the app, right-click does nothing.</p>
+
+    <h2 id="still">Still stuck?</h2>
+    <p>Ask on <a href="{{DISCORD}}" rel="noopener">Discord</a> with a screenshot of the System Check result. See <a href="support.html">Contact and support</a> for what to include.</p>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#gateway">Gateway offline</a></li><li><a href="#model">Model does not answer</a></li><li><a href="#key">Not yet verified</a></li><li><a href="#roblox">Roblox Studio</a></li><li><a href="#computer">Computer Control</a></li><li><a href="#smartscreen">Installer blocked</a></li><li><a href="#spelling">Spelling menu</a></li><li><a href="#still">Still stuck</a></li></ul>
+    {{DISCORD_BUTTON}}
+  </aside>
+</div>

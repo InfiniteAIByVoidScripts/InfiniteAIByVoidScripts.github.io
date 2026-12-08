@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting | INFINITE AI</title>
+<meta name="description" content="Fix common INFINITE AI problems: the gateway is offline, a model does not answer, Docker is missing, Roblox Studio does not connect, and Computer Control will not start.">
+<meta name="theme-color" content="#0a0f1c">
+<meta property="og:title" content="Troubleshooting | INFINITE AI">
+<meta property="og:description" content="Fix common INFINITE AI problems: the gateway is offline, a model does not answer, Docker is missing, Roblox Studio does not connect, and Computer Control will not start.">
+<meta property="og:image" content="https://infiniteaibyvoidscripts.github.io/assets/img/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="INFINITE AI home">
+      <img src="assets/img/icon-180.png" alt="" width="36" height="36">
+      <span><b>INFINITE AI</b><small>by Void Scripts</small></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="features.html">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html">Get started</a><a href="download.html">Download</a><a href="faq.html" aria-current="page">FAQ</a></nav>
+    <a class="btn btn-primary btn-small btn-download" href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>DOWNLOAD INFINITE AI</a>
+    <details class="menu">
+      <summary aria-label="Open menu">Menu</summary>
+      <nav class="menu-panel" aria-label="Main (small screens)"><a href="features.html">Features</a><a href="computer-control.html">Computer Control</a><a href="marketplace.html">Skills Marketplace</a><a href="getting-started.html">Get started</a><a href="download.html">Download</a><a href="faq.html" aria-current="page">FAQ</a><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe">Download INFINITE AI</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <h1>Troubleshooting</h1>
+    <p class="lede">Start with <b>System Check</b> in the sidebar. It tests every part of your setup and says what failed and how to fix it. The sections below cover the most common cases.</p>
+  </div>
+</header>
+<div class="wrap page-body two">
+  <article class="prose">
+    <h2 id="gateway" style="margin-top:0">The gateway shows as offline</h2>
+    <p>INFINITE AI talks to models through FreeLLMAPI, which runs in Docker on your PC. On start, INFINITE AI starts Docker Desktop and the gateway for you and shows the progress in a small panel.</p>
+    <ul>
+      <li>Wait for Docker Desktop to finish starting, then check again.</li>
+      <li>If Docker Desktop is not installed, open <b>Settings</b>, then <b>System check</b>, to open the setup window that installs it.</li>
+      <li>If the gateway still does not answer, restart Docker Desktop and then INFINITE AI.</li>
+    </ul>
+
+    <h2 id="model">A model does not answer</h2>
+    <ul>
+      <li>Free providers are sometimes busy or rate limited. Try again in a minute, or keep the model on Auto so INFINITE AI can pick another ready model.</li>
+      <li>Open the FreeLLMAPI dashboard and check that your provider keys are still valid.</li>
+      <li>If you replaced your unified key, paste the new one in <b>Settings</b>, under <b>AI Provider Connection</b>.</li>
+    </ul>
+
+    <h2 id="key">Setup says Saved, not yet verified</h2>
+    <p>The key is stored but no model has answered with it yet. Choose <b>Send a test request</b>. If it fails, the message says why, for example that the gateway is offline or the key was refused.</p>
+
+    <h2 id="roblox">Roblox Studio does not connect</h2>
+    <ul>
+      <li>Open Roblox Studio and a place first. INFINITE AI connects through Studio's MCP integration while Studio is running.</li>
+      <li>Open <b>Integrations</b> and run the check for Roblox Studio. It says whether the app is not running, a dependency is missing or the connection failed.</li>
+      <li>Node.js is needed for some Studio connections. The setup window can install it.</li>
+    </ul>
+
+    <h2 id="computer">Computer Control will not start a task</h2>
+    <ul>
+      <li><b>It says Computer Control is switched off.</b> Open <b>Computer Control</b> in the sidebar and switch it on, then ask again or press <b>Start task</b> on the card in the chat.</li>
+      <li><b>It says another task is using the computer.</b> Only one desktop task runs at a time. Wait for it to finish or stop it, then try again.</li>
+      <li><b>It says it is not ready.</b> The message names the problem. Fix it, then use the check again button on the card.</li>
+    </ul>
+
+    <h2 id="smartscreen">Windows blocked the installer</h2>
+    <p>Choose <b>More info</b>, then <b>Run anyway</b>. To be sure the file is genuine, compare its SHA-256 hash with the one on the <a href="download.html">download page</a>.</p>
+
+    <h2 id="spelling">Right-click shows no spelling fixes</h2>
+    <p>The spelling menu appears only in the chat message box, on a word with a red underline. A correctly spelled word shows no menu. Everywhere else in the app, right-click does nothing.</p>
+
+    <h2 id="still">Still stuck?</h2>
+    <p>Ask on <a href="https://discord.gg/TV4QpdKA4q" rel="noopener">Discord</a> with a screenshot of the System Check result. See <a href="support.html">Contact and support</a> for what to include.</p>
+  </article>
+  <aside class="aside" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#gateway">Gateway offline</a></li><li><a href="#model">Model does not answer</a></li><li><a href="#key">Not yet verified</a></li><li><a href="#roblox">Roblox Studio</a></li><li><a href="#computer">Computer Control</a></li><li><a href="#smartscreen">Installer blocked</a></li><li><a href="#spelling">Spelling menu</a></li><li><a href="#still">Still stuck</a></li></ul>
+    <a class="btn btn-line" href="https://discord.gg/TV4QpdKA4q" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 5.3A16.6 16.6 0 0 0 15.5 4l-.5 1a15.4 15.4 0 0 0-6 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C1.8 9.2 1.1 13 1.4 16.7a16.7 16.7 0 0 0 5 2.5l1.1-1.7a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 11.6 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.3-.7-8-3-11.4ZM8.5 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg>JOIN OUR DISCORD</a>
+  </aside>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/img/icon-180.png" alt="" width="36" height="36"><span><b>INFINITE AI</b><small>by Void Scripts</small></span></a>
+        <p class="muted" style="margin-top:16px;max-width:36ch">This is the official website of INFINITE AI. INFINITE AI is made by Void Scripts.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul><li><a href="features.html">Features</a></li><li><a href="computer-control.html">Computer Control</a></li><li><a href="marketplace.html">Skills Marketplace</a></li><li><a href="download.html">Download</a></li></ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul><li><a href="getting-started.html">Get started</a></li><li><a href="installation.html">Installation</a></li><li><a href="account.html">Account setup</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li><li><a href="faq.html">FAQ</a></li></ul>
+      </div>
+      <div>
+        <h2>Community</h2>
+        <ul><li><a href="https://discord.gg/TV4QpdKA4q" rel="noopener">Discord</a></li><li><a href="community.html">Community guidelines</a></li><li><a href="support.html">Contact and support</a></li><li><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup" rel="noopener">GitHub</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-base"><span>INFINITE AI 0.3.24 for Windows. Made by Void Scripts.</span><span>Official website of INFINITE AI</span></div>
+  </div>
+</footer>
+</body>
+</html>
