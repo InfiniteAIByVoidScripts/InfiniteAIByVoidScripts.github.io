@@ -13,5 +13,26 @@
   "store": {
     "version": "1.0.0.0",
     "status": "prepared, not yet submitted"
-  }
+  },
+  "updated": "2026-12-08",
+  "modelModes": [
+    {
+      "name": "Auto Pick",
+      "text": "Picks the right model for each task: text, code, images or video."
+    },
+    {
+      "name": "Max Quality",
+      "text": "Always uses the strongest ready text model. It is slower, so keep it for harder work."
+    }
+  ],
+  "models": [
+    "Nemotron 3 Ultra 550B",
+    "Nemotron 3.5 Super VL",
+    "Nemotron 3.5 Lightning",
+    "Nemotron 3 Nano Omni Reasoning",
+    "Fusion",
+    "Kilo Auto",
+    "Free Router"
+  ],
+  "modelsChecked": "8 December 2026"
 }

@@ -1,16 +1,16 @@
-<!--{"title":"","description":"INFINITE AI is a Windows workspace for AI models, projects and the tools you build with. Made by Void Scripts. This is the official website.","nav":"home"}-->
+<!--{"title":"INFINITE AI by VOID SCRIPTS | AI development app for Windows","description":"INFINITE AI by VOID SCRIPTS is a free Windows app for AI development. Chat with leading AI models, code real projects and build in Roblox Studio and Blender.","nav":"home","schema":["app"]}-->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Build with every AI model from one workspace.</h1>
-      <p class="lede">INFINITE AI is a Windows app made by Void Scripts. Chat with free and local models, work on real projects, build inside Roblox Studio and Blender, and let it use your computer only when you switch that on.</p>
+      <h1><span class="kicker">INFINITE AI by VOID SCRIPTS</span>The AI development workspace for Windows</h1>
+      <p class="lede">INFINITE AI is a Windows app for building with AI. Chat with leading AI models, work on real coding projects, create in Roblox Studio and Blender, and use advanced developer tools from one workspace. Computer Control is there when you need it, and it only works after you switch it on.</p>
       <div class="actions">{{DOWNLOAD_BUTTON}}{{DISCORD_BUTTON}}</div>
       <p class="release-line">Version <b>{{VERSION}}</b> for Windows 10 and 11, 64 bit. Installer size <b>{{SIZE}}</b>. Free to download. <a href="download.html">All download options</a></p>
     </div>
     <div class="bracket">
       {{CHEVRON_LEFT}}
       <figure class="shot" style="margin:0">
-        <img src="assets/shots/home.webp" width="1440" height="900" alt="The INFINITE AI chat screen on Windows, with the sidebar of workspace tools and the message box.">
+        <img src="assets/shots/home.webp" width="1440" height="900" fetchpriority="high" alt="The INFINITE AI chat screen on Windows, with the sidebar of workspace tools and the message box.">
         <figcaption>The chat screen in INFINITE AI {{VERSION}}.</figcaption>
       </figure>
       {{CHEVRON_RIGHT}}
@@ -18,73 +18,121 @@
   </div>
 </section>
 
-<section class="band" aria-labelledby="what">
+<section class="band" aria-labelledby="models">
   <div class="wrap">
     <div class="band-head">
-      <h2 id="what">What you can do with it</h2>
-      <p class="lede">Everything below is in the app you download today. Each screenshot is taken from INFINITE AI itself.</p>
+      <h2 id="models">Choose your model, or let INFINITE AI choose</h2>
+      <p class="lede">Model choice is at the centre of INFINITE AI. Pick a mode in the message box for each request, or pin one model from the Models page.</p>
+    </div>
+    <div class="modes">{{MODEL_MODES}}</div>
+    <h3 class="models-title">Models on the Models page</h3>
+    <ul class="model-grid">{{MODEL_LIST}}</ul>
+    <p class="models-note">Names exactly as INFINITE AI shows them, checked on {{MODELS_CHECKED}}. Your list comes from the AI providers you connect to your FreeLLMAPI gateway, free or paid, so it can hold more models or fewer, and it grows when providers add new ones.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="tools">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="tools">Advanced tools for real development work</h2>
+      <p class="lede">INFINITE AI is an AI coding assistant, a Roblox scripting assistant and a Blender assistant in one AI development workspace.</p>
+    </div>
+    <div class="tool-grid">
+      <article class="tool">
+        <h3>Real coding projects</h3>
+        <p>Open a project folder and give it Read only or Trusted access. INFINITE AI writes, edits, runs and debugs code only inside the folders you allow.</p>
+      </article>
+      <article class="tool">
+        <h3>Roblox Studio AI</h3>
+        <p>Connect Roblox Studio through its official MCP server and ask for scripts, systems and interfaces in a normal chat. <a href="#roblox">See it connected</a></p>
+      </article>
+      <article class="tool">
+        <h3>Blender AI development</h3>
+        <p>With the Blender integration connected, INFINITE AI creates and changes models, scenes and materials, then checks the result in the scene.</p>
+      </article>
+      <article class="tool">
+        <h3>Agents for bigger jobs</h3>
+        <p>Specialist agents inspect, plan, build and check. Progress shows as a task list in the chat, and a task is marked complete only when its output backs it up.</p>
+      </article>
+      <article class="tool">
+        <h3>Results it can confirm</h3>
+        <p>Work in Roblox Studio, Blender and your project files is read back after it runs. A failed step is reported as failed, with the reason.</p>
+      </article>
+      <article class="tool">
+        <h3>System Check</h3>
+        <p>One page tests every part of your setup, from the AI gateway to Roblox Studio, and says exactly what to fix.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="inside">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="inside">See it in the app</h2>
+      <p class="lede">Every screenshot on this site is taken from INFINITE AI itself.</p>
     </div>
 
-    <div class="feature">
+    <div class="feature" id="roblox">
       <div>
-        <h3>Ready in about two minutes</h3>
+        <h3>Roblox Studio, connected to your place</h3>
         <ul>
-          <li>The first launch setup takes you through six short steps: welcome, AI provider, file access, integrations, permissions and a final check.</li>
-          <li>Connect the free FreeLLMAPI gateway, then pick a model yourself or leave it on Auto to use one that is ready.</li>
-          <li>Nothing in setup changes your projects. If you choose Set up later, a Finish setup reminder brings it back.</li>
+          <li>INFINITE AI uses Roblox's own Studio MCP server. There are no tokens, codes or config files to copy.</li>
+          <li>Once connected, Roblox development happens in your normal chats, with every Studio tool available to them.</li>
+          <li>Reading your place is always allowed. Saving the place, publishing, uploads and Open Cloud calls always ask you first.</li>
         </ul>
-        <a href="features.html">See all features</a>
+        <a href="features.html#roblox">Roblox Studio in INFINITE AI</a>
       </div>
-      <figure class="shot quiet" style="margin:0"><img src="assets/shots/setup.webp" width="1000" height="720" alt="The first launch setup window, with six steps from Welcome to Final check." loading="lazy"></figure>
+      <figure class="shot quiet" style="margin:0"><img src="assets/shots/roblox.webp" width="1440" height="900" alt="The ROBLOX page in INFINITE AI, connected to Roblox Studio. All four connection checks have passed and 41 Studio MCP tools are listed." loading="lazy" decoding="async"></figure>
     </div>
 
     <div class="feature flip">
       <div>
-        <h3>Computer Control, only when you allow it</h3>
+        <h3>Computer Control, only when you switch it on</h3>
         <ul>
-          <li>It is off until you switch it on. Switching it on starts nothing by itself.</li>
+          <li>It is off until you switch it on, and switching it on starts nothing by itself.</li>
           <li>When a task needs your desktop, INFINITE AI shrinks to a small panel at the top right with a blue outline, and a blue ring follows the pointer while it moves it.</li>
-          <li>Stop ends the session at once. Payments, passwords, deleting and publishing still ask you first.</li>
+          <li>You stay in control. Stop ends the session at once, and payments, passwords, deleting and publishing still ask you first.</li>
         </ul>
         <a href="computer-control.html">How Computer Control works</a>
       </div>
-      <figure class="shot quiet" style="margin:0"><img src="assets/shots/computer-control.webp" width="1440" height="900" alt="The Computer Control page with its single switch turned on. The status reads On, waiting for a task, and nothing has started." loading="lazy"></figure>
+      <figure class="shot quiet" style="margin:0"><img src="assets/shots/computer-control.webp" width="1440" height="900" alt="The Computer Control page with its single switch turned on. The status reads On, waiting for a task, and nothing has started." loading="lazy" decoding="async"></figure>
     </div>
 
     <div class="feature">
       <div>
         <h3>A Skills Marketplace you can check</h3>
         <ul>
-          <li>Official skills are verified by Void Scripts. Community skills are shared by members and reviewed by moderators.</li>
+          <li>Official skills are verified by VOID SCRIPTS. Community skills are shared by members and reviewed by moderators.</li>
           <li>Every package is scanned before upload, on submission and again on install. Scripts inside skills never run on their own.</li>
           <li>Browsing and installing need no account.</li>
         </ul>
         <a href="marketplace.html">About the Skills Marketplace</a>
       </div>
-      <figure class="shot quiet" style="margin:0"><img src="assets/shots/marketplace.webp" width="1440" height="900" alt="The Skills Marketplace in INFINITE AI, listing Official and Community skills with categories and install buttons." loading="lazy"></figure>
+      <figure class="shot quiet" style="margin:0"><img src="assets/shots/marketplace.webp" width="1440" height="900" alt="The Skills Marketplace in INFINITE AI, listing Official and Community skills with categories and install buttons." loading="lazy" decoding="async"></figure>
     </div>
 
     <div class="feature flip">
       <div>
-        <h3>Roblox Studio, Blender and your other tools</h3>
+        <h3>Ready in about two minutes</h3>
         <ul>
-          <li>Connect Roblox Studio and Blender through their real integrations, then ask for scripts, systems, models or scenes.</li>
-          <li>Roblox permissions are explicit. Bulk deletion, publishing and uploads always ask first.</li>
-          <li>System Check tests every part of your setup and says exactly what to fix.</li>
+          <li>The first launch setup takes you through six short steps: welcome, AI provider, file access, integrations, permissions and a final check.</li>
+          <li>Connect the free FreeLLMAPI gateway, then keep Auto Pick or choose a model yourself.</li>
+          <li>Nothing in setup changes your projects. If you choose Set up later, a Finish setup reminder brings it back.</li>
         </ul>
         <a href="getting-started.html">Get started</a>
       </div>
-      <figure class="shot quiet" style="margin:0"><img src="assets/shots/system-check.webp" width="1440" height="900" alt="The System Check page, listing each check with a Run all checks button." loading="lazy"></figure>
+      <figure class="shot quiet" style="margin:0"><img src="assets/shots/setup.webp" width="1000" height="720" alt="The first launch setup window, with six steps from Welcome to Final check." loading="lazy" decoding="async"></figure>
     </div>
   </div>
 </section>
 
 <section class="band deep" aria-labelledby="maker">
   <div class="wrap maker">
-    <img src="assets/img/void-scripts-logo.webp" width="160" height="160" alt="The Void Scripts logo: two white chevrons around a rounded bar.">
+    <img src="assets/img/void-scripts-logo.webp" width="160" height="160" alt="VOID SCRIPTS logo: two white chevrons around a rounded bar." loading="lazy" decoding="async">
     <div>
-      <h2 id="maker">Made by Void Scripts</h2>
-      <p class="lede">INFINITE AI is designed, built and maintained by Void Scripts. This is its official website. The official download comes from the Void Scripts page on GitHub. A Microsoft Store version is being prepared.</p>
+      <h2 id="maker">Made by VOID SCRIPTS</h2>
+      <p class="lede">INFINITE AI is designed, built and maintained by VOID SCRIPTS. This is its official website, and the official download comes from the VOID SCRIPTS page on GitHub. A Microsoft Store version is being prepared.</p>
       <p class="muted" style="margin:0">Questions, ideas and bug reports go to the official Discord.</p>
     </div>
   </div>
@@ -94,7 +142,7 @@
   <div class="wrap">
     <div class="get">
       <div>
-        <h2 id="get">Get INFINITE AI for Windows</h2>
+        <h2 id="get">Download INFINITE AI for Windows</h2>
         <p class="muted" style="max-width:56ch;margin:0">The installer sets up INFINITE AI for your Windows user. It checks for updates when it starts and asks before installing one. Your settings, conversations and saved keys are kept.</p>
         <dl class="spec">
           <dt>Version</dt><dd>{{VERSION}}, released {{DATE}}</dd>
