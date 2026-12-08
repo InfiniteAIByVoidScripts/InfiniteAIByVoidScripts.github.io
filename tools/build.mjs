@@ -181,7 +181,7 @@ ${meta.noindex ? "" : `<script type="application/ld+json">${jsonLd(file, meta, m
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="./" aria-label="INFINITE AI by VOID SCRIPTS, home">
-      <img src="assets/img/icon-180.png" alt="" width="36" height="36">
+      <img src="assets/img/icon-180.png" alt="INFINITE AI logo" width="36" height="36">
       <span><b>INFINITE AI</b><small>by VOID SCRIPTS</small></span>
     </a>
     <nav class="nav" aria-label="Main">${nav}</nav>
@@ -199,7 +199,7 @@ ${body}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="36" height="36"><span><b>INFINITE AI</b><small>by VOID SCRIPTS</small></span></a>
+        <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="INFINITE AI logo" width="36" height="36"><span><b>INFINITE AI</b><small>by VOID SCRIPTS</small></span></a>
         <p class="muted" style="margin-top:16px;max-width:36ch">The official website of INFINITE AI, the AI development app for Windows made by VOID SCRIPTS.</p>
       </div>
       <div>
