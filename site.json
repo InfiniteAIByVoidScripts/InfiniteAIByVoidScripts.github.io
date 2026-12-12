@@ -1,20 +1,20 @@
 {
   "siteUrl": "https://infiniteaibyvoidscripts.github.io",
-  "version": "0.3.33",
-  "sizeBytes": 8870952,
-  "sizeLabel": "8.5 MB",
-  "sha256": "3b56671c199ba9b62ae420655863af27eaa29c20057b9f991aecbe883b1708c2",
-  "releaseDate": "10 December 2026",
+  "version": "0.3.34",
+  "sizeBytes": 10835411,
+  "sizeLabel": "10.3 MB",
+  "sha256": "fdc618675be87d1b5e3eb812d6e1a7bd8544163e3158a4445a07648b4f5bcf14",
+  "releaseDate": "12 December 2026",
   "downloadUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe",
   "releasesUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases",
-  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.3.33",
+  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.3.34",
   "setupRepoUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup",
   "discordUrl": "https://discord.gg/TV4QpdKA4q",
   "store": {
     "version": "1.0.0.0",
     "status": "prepared, not yet submitted"
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-12",
   "modelModes": [
     {
       "name": "Infinite Max",

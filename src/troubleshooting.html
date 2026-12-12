@@ -40,7 +40,22 @@
     </ul>
 
     <h2 id="smartscreen">Windows blocked the installer</h2>
-    <p>Choose <b>More info</b>, then <b>Run anyway</b>. To be sure the file is genuine, compare its SHA256 hash with the one on the <a href="download.html">download page</a>.</p>
+    <p><b>"Windows protected your PC" (SmartScreen):</b> choose <b>More info</b>, then <b>Run anyway</b>. INFINITE AI has no code signing certificate yet, so Windows does not recognise the publisher. To be sure the file is genuine, compare its SHA256 hash with the one on the <a href="download.html">download page</a>. Your browser may also say the file "isn't commonly downloaded": choose <b>Keep</b>.</p>
+    <p><b>"Smart App Control blocked an app":</b> Smart App Control (Windows 11) blocks every program without a trusted code signature and has no "run anyway" option. Until INFINITE AI is code signed or in the Microsoft Store, the only way is to turn Smart App Control off in Windows Security, App and browser control. That is your choice: it lowers a protection, and on some Windows versions it cannot be turned back on without resetting Windows.</p>
+    <p><b>Security software removed the program</b> (installer error <code>IAI-E201</code> or <code>IAI-E202</code>): allow INFINITE AI in your security software, check its quarantine, then run the installer again. Your conversations and settings are kept.</p>
+
+    <h2 id="codes">INFINITE AI shows an error code</h2>
+    <ul>
+      <li><code>IAI-E101</code>: the Microsoft Edge WebView2 Runtime is missing. Install it from <a href="https://go.microsoft.com/fwlink/p/?LinkId=2124703" rel="noopener">Microsoft</a>, then open INFINITE AI again.</li>
+      <li><code>IAI-E102</code>: INFINITE AI cannot write its data folder. Allow it in Controlled folder access or your security software.</li>
+      <li><code>IAI-E103</code> or <code>IAI-E104</code>: INFINITE AI could not start. Run the installer again (your data is kept). If it happens again, send the report below.</li>
+      <li><code>IAI-E200</code>: Windows 10 or 11 is required. <code>IAI-E203</code>: close INFINITE AI completely and run the installer again.</li>
+    </ul>
+
+    <h2 id="report">Send a diagnostic report</h2>
+    <p>In INFINITE AI: <b>Settings</b>, <b>System Check</b>, <b>Diagnostic report</b>. It saves a text file to your Downloads folder. If INFINITE AI does not open at all, open PowerShell and paste:</p>
+    <pre><code>irm https://raw.githubusercontent.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/main/diagnose.ps1 | iex</code></pre>
+    <p>Both only read: they change nothing and send nothing, and they remove your user name, keys and passwords. The file is saved on your PC; read it, then share it on Discord only if you want help.</p>
 
     <h2 id="spelling">Right click shows no spelling fixes</h2>
     <p>The spelling menu appears only in the chat message box, on a word with a red underline. A correctly spelled word shows no menu. Everywhere else in the app, right click does nothing.</p>
@@ -50,7 +65,7 @@
   </article>
   <aside class="aside" aria-label="On this page">
     <h2>On this page</h2>
-    <ul><li><a href="#gateway">Gateway offline</a></li><li><a href="#model">Model does not answer</a></li><li><a href="#key">Not yet verified</a></li><li><a href="#roblox">Roblox Studio</a></li><li><a href="#computer">Computer Control</a></li><li><a href="#smartscreen">Installer blocked</a></li><li><a href="#spelling">Spelling menu</a></li><li><a href="#still">Still stuck</a></li></ul>
+    <ul><li><a href="#gateway">Gateway offline</a></li><li><a href="#model">Model does not answer</a></li><li><a href="#key">Not yet verified</a></li><li><a href="#roblox">Roblox Studio</a></li><li><a href="#computer">Computer Control</a></li><li><a href="#smartscreen">Installer blocked</a></li><li><a href="#codes">Error codes</a></li><li><a href="#report">Diagnostic report</a></li><li><a href="#spelling">Spelling menu</a></li><li><a href="#still">Still stuck</a></li></ul>
     {{DISCORD_BUTTON}}
   </aside>
 </div>

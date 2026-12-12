@@ -62,28 +62,29 @@
       <li>Windows 10 or 11, 64 bit.</li>
       <li>An internet connection for the first setup.</li>
       <li>Free disk space for the app, and for Docker Desktop if you do not have it yet.</li>
+      <li>No administrator rights and no developer tools. You do not need Node.js, Git or PowerShell.</li>
     </ul>
 
     <h2 id="install">Install</h2>
     <ol class="steps">
-      <li><b>Download the installer</b><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><code>Infinite-AI-Setup.exe</code></a>, version 0.3.33, 8.5 MB.</li>
+      <li><b>Download the installer</b><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe"><code>Infinite-AI-Setup.exe</code></a>, version 0.3.34, 10.3 MB.</li>
       <li><b>Run it</b>If Windows SmartScreen says it protected your PC, choose <b>More info</b> and then <b>Run anyway</b>. The installer has no paid code signing certificate yet, so SmartScreen does not recognise it. You can check the file first with its hash, below.</li>
       <li><b>Finish</b>INFINITE AI goes into <code>%LOCALAPPDATA%\INFINITE AI</code> with a Start menu shortcut in the VOID SCRIPTS folder. A desktop shortcut and starting the app at the end are both ticked by default.</li>
-      <li><b>Let it set up what it needs</b>On first start, a setup window installs anything missing (Docker Desktop, Git, Node.js) and downloads FreeLLMAPI. Windows asks you to approve each of those installers.</li>
+      <li><b>Let it set up the AI gateway</b>The installer itself only installs INFINITE AI (and WebView2 if needed), checks that it starts, and takes about a minute. On first start, INFINITE AI walks you through its AI gateway: it offers to install Docker Desktop if you do not have it (Windows asks you to approve it, and it often needs one restart; INFINITE AI carries on by itself afterwards). Git and Node.js are optional and offered later in Settings.</li>
     </ol>
-    <p>WebView2, which INFINITE AI uses to draw its window, is installed automatically if your PC does not have it.</p>
+    <p>WebView2, which INFINITE AI uses to draw its window, is installed automatically if your PC does not have it (this needs internet). Something went wrong? See <a href="troubleshooting.html#smartscreen">Windows blocked the installer</a> and <a href="troubleshooting.html#codes">error codes</a>.</p>
 
     <h2 id="verify">Check your download</h2>
     <p>Every release includes a <code>SHA256SUMS.txt</code> file. In PowerShell, in the folder you downloaded to:</p>
     <pre><code>Get-FileHash .\Infinite-AI-Setup.exe -Algorithm SHA256</code></pre>
-    <p>The result must match the hash for version 0.3.33:</p>
-    <pre class="hash"><code>3b56671c199ba9b62ae420655863af27eaa29c20057b9f991aecbe883b1708c2</code></pre>
+    <p>The result must match the hash for version 0.3.34:</p>
+    <pre class="hash"><code>fdc618675be87d1b5e3eb812d6e1a7bd8544163e3158a4445a07648b4f5bcf14</code></pre>
 
     <h2 id="update">Update</h2>
     <p>INFINITE AI checks for a new version when it starts and asks before installing it. You can also run a newer installer over your current copy at any time. Your settings, conversations, projects and saved key are kept.</p>
 
     <h2 id="uninstall">Uninstall</h2>
-    <p>Open Windows <b>Settings</b>, then <b>Apps</b>, find INFINITE AI and choose <b>Uninstall</b>. Your settings and conversations are kept unless you tick the option to delete the app data. Docker Desktop, Git and Node.js are not removed.</p>
+    <p>Open Windows <b>Settings</b>, then <b>Apps</b>, find INFINITE AI and choose <b>Uninstall</b>. Your settings and conversations are kept unless you tick the option to delete the app data. Docker Desktop is not removed.</p>
   </article>
   <aside class="aside" aria-label="On this page">
     <h2>On this page</h2>
@@ -113,7 +114,7 @@
         <ul><li><a href="https://discord.gg/TV4QpdKA4q" rel="noopener">Discord</a></li><li><a href="community.html">Community guidelines</a></li><li><a href="support.html">Contact and support</a></li><li><a href="https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup" rel="noopener">GitHub</a></li></ul>
       </div>
     </div>
-    <div class="foot-base"><span>INFINITE AI 0.3.33 for Windows. Made by VOID SCRIPTS.</span><span>Official website of INFINITE AI</span></div>
+    <div class="foot-base"><span>INFINITE AI 0.3.34 for Windows. Made by VOID SCRIPTS.</span><span>Official website of INFINITE AI</span></div>
   </div>
 </footer>
 </body>
