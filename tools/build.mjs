@@ -21,6 +21,7 @@ const NAV = [
   ["computer-control", "computer-control.html", "Computer Control"],
   ["marketplace", "marketplace.html", "Skills Marketplace"],
   ["start", "getting-started.html", "Get started"],
+  ["pricing", "pricing.html", "Pricing"],
   ["download", "download.html", "Download"],
   ["faq", "faq.html", "FAQ"],
 ];
@@ -49,6 +50,8 @@ const vars = {
   MODEL_LIST_TEXT: `${site.models.slice(0, 2).join(", ")} and ${site.models[3]}`,
   MODEL_LIST: site.models.map((m) => `<li>${esc(m)}</li>`).join(""),
   MODEL_MODES: site.modelModes.map((m) => `<article class="mode"><h3>${esc(m.name)}</h3><p>${esc(m.text)}</p></article>`).join(""),
+  PLAN_CARDS: site.plans.map((p) => `<article class="mode"><h3>${esc(p.name)}</h3><p class="price"><b>${p.pricePence === 0 ? "£0" : `£${(p.pricePence / 100).toFixed(2)}`}</b> ${p.pricePence === 0 ? "for ever" : "a month"}</p><p>${esc(p.tagline)}</p><ul>${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul></article>`).join(""),
+  PAYMENTS_NOTE: site.paidPlansOpen ? "Buy or change a plan in the app, under Account. Payments are handled by Stripe." : "Paid plans are being set up and cannot be bought yet. Everything in Free is available now.",
   ICON_DOWNLOAD: icon.download,
   ICON_DISCORD: icon.discord,
   ICON_GITHUB: icon.github,
@@ -204,7 +207,7 @@ ${body}
       </div>
       <div>
         <h2>Product</h2>
-        <ul><li><a href="features.html">Features</a></li><li><a href="./#models">AI models</a></li><li><a href="computer-control.html">Computer Control</a></li><li><a href="marketplace.html">Skills Marketplace</a></li><li><a href="download.html">Download</a></li></ul>
+        <ul><li><a href="features.html">Features</a></li><li><a href="./#models">AI models</a></li><li><a href="computer-control.html">Computer Control</a></li><li><a href="marketplace.html">Skills Marketplace</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="download.html">Download</a></li></ul>
       </div>
       <div>
         <h2>Help</h2>
@@ -213,6 +216,10 @@ ${body}
       <div>
         <h2>Community</h2>
         <ul><li><a href="${site.discordUrl}" rel="noopener">Discord</a></li><li><a href="community.html">Community guidelines</a></li><li><a href="support.html">Contact and support</a></li><li><a href="${site.setupRepoUrl}" rel="noopener">GitHub</a></li></ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of service</a></li><li><a href="subscriptions.html">Subscriptions and refunds</a></li><li><a href="acceptable-use.html">Acceptable use</a></li></ul>
       </div>
     </div>
     <div class="foot-base"><span>INFINITE AI ${site.version} for Windows. Made by VOID SCRIPTS.</span><span>Official website of INFINITE AI</span></div>

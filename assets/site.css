@@ -254,3 +254,9 @@ pre { max-width: 100%; overflow-x: auto; }
 .tool p { margin: 0; color: #c9d0dd; font-size: .97rem; }
 @media (max-width: 1020px) { .tool-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .modes, .tool-grid { grid-template-columns: 1fr; } .model-grid { grid-template-columns: 1fr; } }
+
+/* Pricing cards */
+.plans .mode ul { margin: 12px 0 0; padding-left: 18px; }
+.plans .mode li { margin: 6px 0; }
+.plans .price { font-size: 1.05rem; margin: 6px 0 10px; }
+.plans .price b { font-size: 2rem; letter-spacing: -0.01em; }

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://*.supabase.co http://127.0.0.1:54321; base-uri 'none'; form-action 'none'">
+<title>Reset your password · Infinite AI</title>
+<link rel="stylesheet" href="../auth.css">
+<link rel="icon" href="../logo.png">
+</head>
+<body data-page="reset">
+<header class="brand"><img src="../logo.png" alt=""><div><b>INFINITE AI</b><span>BY VOID SCRIPTS</span></div></header>
+
+<main class="card" aria-live="polite">
+  <section id="state-loading">
+    <div class="badge wait"><div class="spinner" aria-hidden="true"></div></div>
+    <h1>Checking your reset link…</h1>
+    <p>This takes a moment. Please keep this page open.</p>
+  </section>
+
+  <section id="state-form" class="hidden">
+    <h1>Choose a new password</h1>
+    <p>For <span class="email" id="form-email"></span></p>
+    <form id="password-form" novalidate>
+      <label>New password<input id="new-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+      <label>Type it again<input id="confirm-password" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+      <button class="btn primary" id="password-button" type="submit">SAVE NEW PASSWORD</button>
+    </form>
+    <div class="note" id="password-note" role="status"></div>
+  </section>
+
+  <section id="state-success" class="hidden">
+    <div class="badge ok" aria-hidden="true">✓</div>
+    <h1>Password changed</h1>
+    <p>Your Infinite AI password has been changed, and every device was signed out for safety.</p>
+    <p>Return to the Infinite AI desktop application and log in with your email address and new password.</p>
+    <div class="actions"><a class="btn primary" id="open-app" href="#">RETURN TO INFINITE AI</a></div>
+    <div class="panel" id="manual">
+      <h2>Open Infinite AI manually</h2>
+      <ol>
+        <li>Open the Windows Start menu, type <strong>INFINITE AI</strong> and press Enter (or double-click the INFINITE AI shortcut on your desktop).</li>
+        <li>Choose <strong>Sign in</strong> and log in with your new password.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="state-error" class="hidden">
+    <div class="badge bad" aria-hidden="true">!</div>
+    <h1 id="error-title">This reset link can't be used</h1>
+    <p id="error-text"></p>
+    <p id="error-hint" class="hidden"></p>
+    <div class="actions"><button class="btn secondary hidden" id="retry" type="button">Try again</button></div>
+  </section>
+
+  <section id="resend" class="panel hidden">
+    <h2>Send a new reset link</h2>
+    <p>Enter the email address of your Infinite AI account.</p>
+    <form id="resend-form" novalidate>
+      <label>Email address<input id="resend-email" type="email" autocomplete="email" required maxlength="254"></label>
+      <button class="btn primary" id="resend-button" type="submit">SEND RESET LINK</button>
+    </form>
+    <div class="note" id="resend-note" role="status"></div>
+  </section>
+</main>
+<footer>Infinite AI · VOID SCRIPTS · This page never stores your sign-in.</footer>
+<script src="../config.js"></script>
+<script src="../auth.js"></script>
+</body>
+</html>

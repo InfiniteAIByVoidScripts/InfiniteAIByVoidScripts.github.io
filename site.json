@@ -1,20 +1,20 @@
 {
   "siteUrl": "https://infiniteaibyvoidscripts.github.io",
-  "version": "0.4.0",
-  "sizeBytes": 11115978,
+  "version": "0.4.3",
+  "sizeBytes": 11127361,
   "sizeLabel": "10.6 MB",
-  "sha256": "a1e2961c4fe49411dcc87471dbe6b5df6f2386594f5c3af201a7c46f688e73cb",
-  "releaseDate": "13 December 2026",
+  "sha256": "27301b318a4a2921c02333468f43e60690d61fd6242b6312c3f59f5b07f46b5a",
+  "releaseDate": "14 December 2026",
   "downloadUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/latest/download/Infinite-AI-Setup.exe",
   "releasesUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases",
-  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.4.0",
+  "releaseUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup/releases/tag/v0.4.3",
   "setupRepoUrl": "https://github.com/InfiniteAIByVoidScripts/Infinite-AI-Setup",
   "discordUrl": "https://discord.gg/TV4QpdKA4q",
   "store": {
     "version": "1.0.0.0",
     "status": "prepared, not yet submitted"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "modelModes": [
     {
       "name": "Infinite Max",
@@ -38,5 +38,45 @@
     "Kilo Auto",
     "Free Router"
   ],
-  "modelsChecked": "8 December 2026"
+  "modelsChecked": "8 December 2026",
+  "paidPlansOpen": false,
+  "plans": [
+    {
+      "key": "free",
+      "name": "Free",
+      "pricePence": 0,
+      "tagline": "Every tool, no card, no time limit.",
+      "features": [
+        "Every INFINITE AI tool: chat, agents, Website Builder, Roblox and Blender",
+        "The full skill library and connector catalogue",
+        "Up to four tasks at once, team mode included",
+        "Community access"
+      ]
+    },
+    {
+      "key": "priority",
+      "name": "Priority",
+      "pricePence": 499,
+      "tagline": "Served first when shared services are busy.",
+      "features": [
+        "Everything in Free",
+        "Served before Free when INFINITE AI's shared services are busy",
+        "Your plan follows your account to every PC",
+        "Supports INFINITE AI's development"
+      ]
+    },
+    {
+      "key": "founders",
+      "name": "Founders",
+      "pricePence": 1499,
+      "tagline": "Priority plus a seat in the Founders development community.",
+      "features": [
+        "Everything in Priority",
+        "Highest priority when shared services are busy",
+        "Founders community: roadmap votes, suggestions and feedback",
+        "Early beta builds and the Founders changelog"
+      ]
+    }
+  ],
+  "fairUse": "Every plan has the same tools and limits. Membership changes priority only: when INFINITE AI's shared services are busy, higher plans are served first. Work within fair use and the availability of the model providers you use. Third-party connectors may need your own account, API key or credits, billed by that provider, not by INFINITE AI."
 }

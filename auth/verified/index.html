@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://*.supabase.co http://127.0.0.1:54321; base-uri 'none'; form-action 'none'">
+<title>Verify your email · Infinite AI</title>
+<link rel="stylesheet" href="../auth.css">
+<link rel="icon" href="../logo.png">
+</head>
+<body data-page="verified">
+<header class="brand"><img src="../logo.png" alt=""><div><b>INFINITE AI</b><span>BY VOID SCRIPTS</span></div></header>
+
+<main class="card" aria-live="polite">
+  <section id="state-loading">
+    <div class="badge wait"><div class="spinner" aria-hidden="true"></div></div>
+    <h1>Verifying your email…</h1>
+    <p>This takes a moment. Please keep this page open.</p>
+  </section>
+
+  <section id="state-success" class="hidden">
+    <div class="badge ok" aria-hidden="true">✓</div>
+    <h1>Email successfully verified!</h1>
+    <p>Your Infinite AI account has been verified.</p>
+    <p>You can now return to the Infinite AI desktop application and log in using your registered email address and password.</p>
+    <p id="success-email" class="hidden">Verified address: <span class="email" id="success-email-value"></span></p>
+    <div class="actions"><a class="btn primary" id="open-app" href="#">RETURN TO INFINITE AI</a></div>
+    <div class="panel" id="manual">
+      <h2>Open Infinite AI manually</h2>
+      <p>If the app did not open:</p>
+      <ol>
+        <li>Open the Windows Start menu, type <strong>INFINITE AI</strong> and press Enter (or double-click the INFINITE AI shortcut on your desktop).</li>
+        <li>Choose <strong>Sign in</strong> and log in with the email address and password you registered with.</li>
+      </ol>
+      <p>Not installed on this computer? Install Infinite AI first, then sign in.</p>
+    </div>
+  </section>
+
+  <section id="state-error" class="hidden">
+    <div class="badge bad" aria-hidden="true">!</div>
+    <h1 id="error-title">We couldn't verify your email</h1>
+    <p id="error-text"></p>
+    <p id="error-hint" class="hidden"></p>
+    <div class="actions"><button class="btn secondary hidden" id="retry" type="button">Try again</button></div>
+  </section>
+
+  <section id="resend" class="panel hidden">
+    <h2>Send a new verification email</h2>
+    <p>Enter the email address you registered with. If it belongs to an account that still needs verifying, we'll send a new link.</p>
+    <form id="resend-form" novalidate>
+      <label>Email address<input id="resend-email" type="email" autocomplete="email" required maxlength="254"></label>
+      <button class="btn primary" id="resend-button" type="submit">RESEND VERIFICATION EMAIL</button>
+    </form>
+    <div class="note" id="resend-note" role="status"></div>
+  </section>
+</main>
+<footer>Infinite AI · VOID SCRIPTS · This page never stores your sign-in.</footer>
+<script src="../config.js"></script>
+<script src="../auth.js"></script>
+</body>
+</html>
