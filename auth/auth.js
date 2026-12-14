@@ -12,6 +12,8 @@
   var page = document.body.getAttribute("data-page");
   var base = String(cfg.supabaseUrl || "").replace(/\/+$/, "");
   var COOLDOWN_SECONDS = 60;
+  // Where these pages live (…/auth), for the return address in new emails.
+  function pagesBase() { return location.origin + location.pathname.replace(/\/(verified|reset)\/.*$/, ""); }
 
   var $ = function (id) { return document.getElementById(id); };
   var show = function (id) { $(id).classList.remove("hidden"); };
@@ -26,11 +28,17 @@
   var fragment = new URLSearchParams(location.hash.replace(/^#/, ""));
   var link = {
     tokenHash: query.get("token_hash"),
-    type: query.get("type"),
+    type: query.get("type") || fragment.get("type"),
     errorCode: fragment.get("error_code") || query.get("error_code"),
     errorDescription: fragment.get("error_description") || query.get("error_description"),
     accessToken: fragment.get("access_token"),
   };
+  // Supabase's standard emails send a password reset back to the same address as a
+  // verification; pass it on to the reset page with the fragment intact.
+  if (page !== "reset" && link.accessToken && link.type === "recovery") {
+    location.replace("../reset/" + location.hash);
+    return;
+  }
   if (location.search || location.hash) history.replaceState(null, "", location.pathname);
 
   function api(path, options) {
@@ -180,6 +188,18 @@
       return;
     }
     if (link.errorCode) { showError(explain({ status: 403, data: { error_code: link.errorCode } })); return; }
+    // Supabase's standard reset email signs the person in and returns the session in the fragment.
+    if (link.accessToken && link.type === "recovery") {
+      recoveryToken = link.accessToken;
+      link.accessToken = null;
+      api("user", { token: recoveryToken }).then(function (r) {
+        if (!r.ok) { recoveryToken = null; showError(explain(r)); return; }
+        $("form-email").textContent = (r.data && r.data.email) || "your account";
+        only("state-form");
+        $("new-password").focus();
+      }).catch(function () { showError(networkError); });
+      return;
+    }
     if (!link.tokenHash || link.type !== "recovery") {
       showError({ title: "This reset link is incomplete", text: "This page needs the link from your password reset email.", hint: "Send yourself a new reset link below.", resend: true });
       return;
@@ -267,8 +287,8 @@
       $("resend-button").disabled = true;
       note.className = "note"; note.textContent = "Sending…";
       var request = page === "reset"
-        ? api("recover", { method: "POST", body: { email: email } })
-        : api("resend", { method: "POST", body: { type: "signup", email: email } });
+        ? api("recover?redirect_to=" + encodeURIComponent(pagesBase() + "/reset/"), { method: "POST", body: { email: email } })
+        : api("resend", { method: "POST", body: { type: "signup", email: email, options: { email_redirect_to: pagesBase() + "/verified/" } } });
       request.then(function (r) {
         if (r.ok) {
           note.className = "note ok";
